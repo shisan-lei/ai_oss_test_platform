@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "composite": true,
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "_buildId": "id_MC81OmFIVnBZMlhsa0pIbm80bzZVRTVwTUE9PTphYzM2NWQ0NQ==",
+  "include": [
+    "src"
+  ],
+  "_deployId": "id_MS81OmFIVnBZMlhsa0pIbm80bzZVRTVwTUE9PTphYzM2NWQ0NQ==",
+  "_releaseId": "id_Mi81OmFIVnBZMlhsa0pIbm80bzZVRTVwTUE9PTphYzM2NWQ0NQ==",
+  "_versionId": "id_My81OmFIVnBZMlhsa0pIbm80bzZVRTVwTUE9PTphYzM2NWQ0NQ==",
+  "_buildHash": "NC81OmFIVnBZMlhsa0pIbm80bzZVRTVwTUE9PTphYzM2NWQ0NQ=="
+}

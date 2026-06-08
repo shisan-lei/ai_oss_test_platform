@@ -1,0 +1,43 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "baseUrl": "./",
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@shared/*": [
+        "../shared/*"
+      ]
+    },
+    "types": [
+      "vite/client"
+    ]
+  },
+  "_buildId": "id_MC81OmFIVnBZMlhsa0pIbm80bzZRblJsVnc9PTo1YmQ0NGRiZQ==",
+  "include": [
+    "src",
+    "../shared"
+  ],
+  "_deployId": "id_MS81OmFIVnBZMlhsa0pIbm80bzZRblJsVnc9PTo1YmQ0NGRiZQ==",
+  "exclude": [
+    "src/**/*.test.ts",
+    "src/**/*.test.tsx"
+  ],
+  "_releaseId": "id_Mi81OmFIVnBZMlhsa0pIbm80bzZRblJsVnc9PTo1YmQ0NGRiZQ==",
+  "_versionId": "id_My81OmFIVnBZMlhsa0pIbm80bzZRblJsVnc9PTo1YmQ0NGRiZQ==",
+  "_buildHash": "NC81OmFIVnBZMlhsa0pIbm80bzZRblJsVnc9PTo1YmQ0NGRiZQ=="
+}

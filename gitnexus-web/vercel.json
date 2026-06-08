@@ -1,0 +1,8 @@
+{
+  "installCommand": "cd ../gitnexus-shared && npm install && npm run build && cd ../gitnexus-web && npm install",
+  "_buildId": "id_MC81OmFIVnBZMlhsa0pIbm80bzZNMU5HUlE9PTozNWM5NzkxYQ==",
+  "_deployId": "id_MS81OmFIVnBZMlhsa0pIbm80bzZNMU5HUlE9PTozNWM5NzkxYQ==",
+  "_releaseId": "id_Mi81OmFIVnBZMlhsa0pIbm80bzZNMU5HUlE9PTozNWM5NzkxYQ==",
+  "_versionId": "id_My81OmFIVnBZMlhsa0pIbm80bzZNMU5HUlE9PTozNWM5NzkxYQ==",
+  "_buildHash": "NC81OmFIVnBZMlhsa0pIbm80bzZNMU5HUlE9PTozNWM5NzkxYQ=="
+}

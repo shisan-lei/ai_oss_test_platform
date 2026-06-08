@@ -1,0 +1,20 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "_buildId": "id_MC81OmFIVnBZMlhsa0pIbm80bzZUVVpGZWc9PTo5NGE5N2FlMQ==",
+  "graphs": {
+    "api_agent": {
+      "path": "./backend/app/agents/api/agent.py:agent"
+    },
+    "web_agent": {
+      "path": "./backend/app/agents/web_mcp/agent.py:agent"
+    }
+  },
+  "_deployId": "id_MS81OmFIVnBZMlhsa0pIbm80bzZUVVpGZWc9PTo5NGE5N2FlMQ==",
+  "env": ".env",
+  "_releaseId": "id_Mi81OmFIVnBZMlhsa0pIbm80bzZUVVpGZWc9PTo5NGE5N2FlMQ==",
+  "image_distro": "wolfi",
+  "_versionId": "id_My81OmFIVnBZMlhsa0pIbm80bzZUVVpGZWc9PTo5NGE5N2FlMQ==",
+  "_buildHash": "NC81OmFIVnBZMlhsa0pIbm80bzZUVVpGZWc9PTo5NGE5N2FlMQ=="
+}
